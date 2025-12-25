@@ -9,7 +9,6 @@ include('includes/config.php');
 <title>TMS | Tourism Management System</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-
 <script type="applijewelleryion/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
 <link href="css/bootstrap.css" rel='stylesheet' type='text/css' />
 <link href="css/style.css" rel='stylesheet' type='text/css' />
@@ -36,22 +35,11 @@ include('includes/config.php');
 	</div>
 </div>
 
-
-
-
-
-
 <!---holiday---->
 <div class="container">
 	<div class="holiday">
-	
 
-
-
-	
 	<h3>Package List</h3>
-
-					
 <?php $sql = "SELECT * from tbltourpackages order by rand() limit 4";
 $query = $dbh->prepare($sql);
 $query->execute();
